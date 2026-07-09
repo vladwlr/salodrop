@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SALO DROP — Главная</title>
+  <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin />
+  <link rel="preconnect" href="https://api.skinport.com" crossorigin />
+  <link rel="preconnect" href="https://prices.csgotrader.app" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=175" />
+</head>
+<body data-page="home">
+  <header class="topbar">
+    <div class="topbar__left">
+      <a class="brand" href="index.html" aria-label="SALO DROP"><img src="assets/logo-clean.webp" alt="SALO DROP" /></a>
+      <button class="lang" type="button"><span class="flag">🇺🇦</span><span class="chev">⌄</span></button>
+      <div class="socials" aria-label="Социальные сети">
+        <button>VK</button><button>◉</button><button>◌</button><button>♪</button><button>▶</button><button>◫</button><button>◎</button>
+      </div>
+      <a class="season-link" href="#cases"><img class="season" src="assets/season-clean.webp" alt="SALO SUMMER" /></a>
+    </div>
+    <div class="topbar__right">
+      <button class="icon-btn" aria-label="Уведомления">🔔</button>
+      <button class="balance" id="balanceButton" title="1 сало-коин = 1 грн"><img class="coin-icon coin-icon--balance" src="assets/salo-coin.png" alt=""><b id="balanceValue">25 000</b></button>
+      <button class="add-balance" id="addBalance" title="Добавить тестовый баланс">＋</button>
+      <button class="inventory-button" id="inventoryButton" type="button" title="Открыть инвентарь"><span class="inventory-icon">🎒</span><span class="inventory-label">Инвентарь</span><b id="inventoryCount">0</b></button>
+      <button class="sound-toggle" id="soundToggle" type="button" title="Вкл/выкл звук">🔊</button>
+      <div class="avatar"><span>🐷</span><b>2</b></div>
+      <button class="menu-btn">☰</button>
+    </div>
+  </header>
+
+  <nav class="navline">
+    <div class="navlinks" aria-label="Игровые режимы">
+      <a class="navtext-link" href="upgrade.html"><span>↗</span><span>Хряпгрейд</span></a>
+      <a class="navtext-link" href="#" data-mode-nav data-mode-name="Мясокомбинат"><span>⇄</span><span>Мясокомбинат</span></a>
+      <a class="navtext-link" href="#" data-mode-nav data-mode-name="Свиные Бои"><span>⚔</span><span>Свиные Бои</span></a>
+      <a class="navtext-link" href="#" data-mode-nav data-mode-name="Бонусы"><span>🎁</span><span>Бонусы</span></a>
+      <a class="navtext-link" href="#" data-mode-nav data-mode-name="Партнёрам"><span>👥</span><span>Партнёрам</span></a>
+    </div>
+    <div class="stats">
+      <span>🐽 <b>10 869 764</b> открыто кейсов</span>
+      <span>⚙ <b>4 124 266</b> апгрейдов</span>
+      <span>📦 <b>160 818</b> контрактов</span>
+      <span>🐷 <b>200 310</b> игроков</span>
+    </div>
+  </nav>
+
+  <aside class="sidebar">
+    <div class="online"><span class="dot"></span><b id="onlineCount">361</b><small>игроков<br>онлайн</small></div>
+    <div class="side-tabs"><button class="active">▦</button><button>🔥</button></div>
+    <div class="side-feed-viewport"><div class="side-feed" id="sideFeed"></div></div>
+  </aside>
+
+  <main class="page">
+    <section class="showcase">
+      <a class="hero" href="#cases"><img src="assets/hero.webp" alt="SALO SUMMER event" fetchpriority="high" decoding="async" /></a>
+      <div class="recommend-wrap">
+        <span class="recommend-label">РЕКОМЕНДУЕМ</span>
+        <div class="recommend-grid" id="recommendGrid">
+          <article class="recommend-card skeleton"></article>
+          <article class="recommend-card skeleton"></article>
+          <article class="recommend-card skeleton"></article>
+          <article class="recommend-card skeleton"></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="price-status" id="priceStatus"></div>
+
+    <section class="cases" id="cases">
+      <h1>SALO SUMMER</h1>
+      <div class="case-grid" id="caseGrid"></div>
+    </section>
+  </main>
+
+  <div class="float-tools"><button title="Фильтр">⏳</button><button id="toTop" title="Наверх">▲</button></div>
+  <div class="toast" id="toast"><b>SALO DROP</b><span></span></div>
+
+  <div class="inventory-modal" id="inventoryModal" aria-hidden="true">
+    <div class="inventory-panel">
+      <div class="inventory-head">
+        <div>
+          <div class="inventory-kicker">SALO DROP</div>
+          <h2>Инвентарь</h2>
+        </div>
+        <button class="inventory-close" id="inventoryClose" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <div class="inventory-summary" id="inventorySummary"></div>
+      <div class="inventory-grid" id="inventoryGrid"></div>
+      <div class="inventory-footer">
+        <button class="inventory-sell-all" id="inventorySellAll" type="button">ПРОДАТЬ ВСЕ</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=175"></script>
+</body>
+</html>
